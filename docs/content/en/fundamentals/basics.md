@@ -1,8 +1,8 @@
-# go-lab
-
-
----
 ## Notes
+
+This page contains notes on core language components and concepts.
+
+## Contents
 
 1. [Data Types and Variables](#data-types-and-variables)
 2. [Operators and Control Flow](#operators-and-control-flow)
